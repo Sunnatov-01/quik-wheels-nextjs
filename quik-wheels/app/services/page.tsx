@@ -29,7 +29,7 @@ const CAPABILITIES = [
 export default function Page() {
   return (
     <main className="flex-1">
-      {/* EDITORIAL HEADER + WIDE HIGHWAY IMAGE */}
+      {/* EDITORIAL HEADER + WIDE HIGHWAY IMAGE */} 
       <section className="bg-off-white py-section-md md:py-section-lg border-b border-outline-variant">
         <div className="max-w-7xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-xl">
           <div className="max-w-3xl flex flex-col gap-gutter-md">
