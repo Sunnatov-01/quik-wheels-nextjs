@@ -1,0 +1,9 @@
+{
+  "name": "quik-wheels-nextjs",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix quik-wheels run dev",
+    "build": "npm --prefix quik-wheels run build",
+    "start": "npm --prefix quik-wheels run start"
+  }
+}
